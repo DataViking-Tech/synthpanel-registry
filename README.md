@@ -3,26 +3,38 @@
 Curated index of community-authored packs for [SynthPanel](https://github.com/DataViking-Tech/SynthPanel),
 a lightweight LLM-agnostic research harness for synthetic focus groups.
 
-## Canonical source for SynthPanel packs
+> **Looking for `ai-eval-buyers`, `product-research`, `developer`,
+> `recruiters-talent`, or the other named persona packs?** Those are **SDK
+> builtins** that ship inside `pip install synthpanel` — they are
+> deliberately *not* registry entries and won't appear in `default.json`.
+> After installing, they resolve by name with no import step
+> (`synthpanel pack list` shows all 14). See the
+> [SynthPanel README's "Packs: Builtin vs Registry" section](https://github.com/DataViking-Tech/SynthPanel#packs-builtin-vs-registry)
+> for the full builtin list. **This registry indexes community-authored
+> packs only.**
 
-**This repository is the canonical source of truth for SynthPanel persona
-and instrument packs.** Downstream tooling — the `synthpanel` CLI, MCP
-servers, and agent integrations — resolves pack IDs against `default.json`
-in this repo. Anything bundled inside the SynthPanel package itself is a
-convenience cache or example, not the authoritative catalog.
+## Canonical source for community packs
+
+**This repository is the canonical source of truth for *community-authored*
+SynthPanel packs.** The `synthpanel` CLI resolves community pack IDs against
+`default.json` in this repo (`pack search`, `pack import gh:...`).
 
 Concretely:
 
-- **Registry (this repo) = catalog.** Stable pack IDs, reviewed YAML, and
-  the manifest at `default.json` that lists every pack agents can request.
-- **SynthPanel CLI / MCP = resolver.** Fetches the manifest, looks up the
-  requested pack ID, and pulls the YAML at `packs/<pack-id>/synthpanel-pack.yaml`.
-- **SynthPanel package = runtime.** May ship a small bundled example set so
-  the CLI works offline, but for production research the registry is the
-  source.
+- **Builtin packs = shipped in the SynthPanel wheel.** First-class,
+  maintained in the SynthPanel repo, immediately resolvable by name after
+  `pip install synthpanel`. Never listed here.
+- **Registry (this repo) = community catalog.** Stable pack IDs, reviewed
+  YAML, and the manifest at `default.json` listing every community pack
+  agents can import.
+- **SynthPanel CLI / MCP = resolver.** For community packs, fetches the
+  manifest, looks up the requested pack ID, and pulls the YAML at
+  `packs/<pack-id>/synthpanel-pack.yaml`. Once imported, a community pack
+  resolves by name like a builtin.
 
-If a pack ID in this repo's `default.json` and a bundled SynthPanel copy
-disagree, the registry entry wins.
+Builtin and registry namespaces are kept disjoint (SynthPanel warns on
+collisions at import time); if a community pack ID here somehow shadows a
+locally imported copy, the registry entry wins for re-imports.
 
 ## What this is
 
