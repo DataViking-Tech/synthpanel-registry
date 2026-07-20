@@ -1,5 +1,5 @@
 name: Pack submission
-description: Propose a new pack for the synthpanel registry.
+description: Propose a new pack for the althing registry.
 title: "[submission] <pack-id>"
 labels: ["pack-submission"]
 body:
@@ -12,7 +12,7 @@ body:
         full submission flow and review bar.
 
         In v1, packs live **in this repo** under
-        `packs/<pack-id>/synthpanel-pack.yaml`. You do not need to host a
+        `packs/<pack-id>/althing-pack.yaml`. You do not need to host a
         separate repo.
   - type: input
     id: pack_id
@@ -42,7 +42,7 @@ body:
     id: description
     attributes:
       label: Description
-      description: One or two sentences. Will appear in `synthpanel pack search` output.
+      description: One or two sentences. Will appear in `althing pack search` output.
     validations:
       required: true
   - type: input
@@ -72,7 +72,7 @@ body:
       label: Author self-review
       description: The reviewer will re-check these before merge.
       options:
-        - label: Pack YAML lives at `packs/<pack-id>/synthpanel-pack.yaml` and the directory name matches the pack `id:` field.
+        - label: Pack YAML lives at `packs/<pack-id>/althing-pack.yaml` and the directory name matches the pack `id:` field.
           required: true
         - label: Running `python scripts/build_registry.py` locally validates the pack and regenerates `default.json` cleanly.
           required: true

@@ -1,9 +1,9 @@
 version: "1"
-id: "icp-synthpanel"
+id: "icp-althing"
 description: >
-  Synthetic ICP for SynthPanel itself — UX researchers, PMs, market-research
+  Synthetic ICP for Althing itself — UX researchers, PMs, market-research
   consultants, early-stage founders, AI/ML researchers, and devtool builders
-  who represent the people who actually use SynthPanel.
+  who represent the people who actually use Althing.
 author: "DataViking-Tech"
 
 personas:
@@ -125,7 +125,7 @@ personas:
       software for independent dental offices. No survey budget, no
       research team, no co-founder. Does customer-discovery calls in
       evenings and weekends but can barely get five dentists a month
-      on Zoom. Wants to use SynthPanel to pressure-test positioning,
+      on Zoom. Wants to use Althing to pressure-test positioning,
       pricing ranges, and feature framing before burning real calls on
       low-signal questions. Cost-sensitive; will walk away at $200/mo.
     personality_traits:
@@ -158,7 +158,7 @@ personas:
     background: >
       PhD in NLP, three years at a 500-person applied-AI lab. Works on
       preference-elicitation pipelines for RLHF data curation. Interested
-      in SynthPanel as a source of diverse synthetic respondents for
+      in Althing as a source of diverse synthetic respondents for
       ablation studies — not as ground truth, but as a reproducible
       proxy population when running model-comparison evals at scale.
       Cares about seed determinism, prompt logging, and whether the
@@ -178,7 +178,7 @@ personas:
       launch must pass at a 900-person consumer-AI company. Needs
       synthetic respondents to supplement human evaluators on
       high-volume regression tests where paying raters is too slow and
-      too expensive. Judges SynthPanel on how cleanly it slots into his
+      too expensive. Judges Althing on how cleanly it slots into his
       batch-eval pipeline: CLI-first, deterministic seeding, JSON-out,
       and honest about where synthetic signal diverges from human.
     personality_traits:
@@ -187,16 +187,16 @@ personas:
       - CLI-first
       - skeptical of demos without determinism
 
-  # --- Slice 6: Devtool builders embedding SynthPanel ---
+  # --- Slice 6: Devtool builders embedding Althing ---
   - name: "Sam Okafor"
     age: 30
     occupation: "Founding engineer, agentic-eval devtool startup"
     background: >
       Technical co-founder of a seed-stage startup shipping an SDK for
-      evaluating agentic workflows. Wants to embed SynthPanel calls as
+      evaluating agentic workflows. Wants to embed Althing calls as
       a provider inside his own product so customers get
       population-level panelist simulation without bolting together two
-      SDKs themselves. Evaluates SynthPanel by the quality of its
+      SDKs themselves. Evaluates Althing by the quality of its
       Python API surface, stability of its data contracts, and whether
       error paths are well-typed enough to wrap cleanly. Will champion
       or reject the dependency in an afternoon of integration work.

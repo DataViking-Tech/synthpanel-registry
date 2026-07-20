@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://raw.githubusercontent.com/DataViking-Tech/synthpanel-registry/main/schema/default.schema.json",
-  "title": "synthpanel-registry default.json",
-  "description": "Manifest of community-registered synthpanel packs.",
+  "$id": "https://raw.githubusercontent.com/DataViking-Tech/althing-registry/main/schema/default.schema.json",
+  "title": "althing-registry default.json",
+  "description": "Manifest of community-registered althing packs.",
   "type": "object",
   "additionalProperties": false,
   "required": ["schema_version", "generated_at", "packs"],

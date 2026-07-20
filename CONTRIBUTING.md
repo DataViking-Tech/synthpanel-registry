@@ -1,11 +1,11 @@
-# Contributing to synthpanel-registry
+# Contributing to althing-registry
 
-Thanks for proposing a pack for the SynthPanel registry. This repo is a thin,
+Thanks for proposing a pack for the Althing registry. This repo is a thin,
 curated index — every entry is human-reviewed against the same bar.
 
 ## How packs are hosted
 
-Packs live **in this repo** under `packs/<pack-id>/synthpanel-pack.yaml`, one
+Packs live **in this repo** under `packs/<pack-id>/althing-pack.yaml`, one
 directory per pack. The directory name must match the pack's top-level `id:`
 field. The root `default.json` is a generated manifest built from those
 directories by `scripts/build_registry.py`.
@@ -15,15 +15,15 @@ one curated tree so the review bar is uniform and auditable.)
 
 ## Before you submit
 
-1. **Write your pack YAML.** Put it at `packs/<pack-id>/synthpanel-pack.yaml`.
+1. **Write your pack YAML.** Put it at `packs/<pack-id>/althing-pack.yaml`.
    See the seed packs in `packs/` for examples. Required top-level fields:
    `id`, `version`, `description`, `author`, `personas`.
 2. **Validate locally** by regenerating the manifest:
    ```
-   pip install pyyaml jsonschema synthpanel
+   pip install pyyaml jsonschema althing
    python scripts/build_registry.py
    ```
-   The script validates every pack against synthpanel's `validate_persona_pack`
+   The script validates every pack against althing's `validate_persona_pack`
    and rewrites `default.json` deterministically.
 3. **Open a pack submission issue** using the
    [pack-submission template](.github/ISSUE_TEMPLATE/pack-submission.yml).
@@ -33,7 +33,7 @@ one curated tree so the review bar is uniform and auditable.)
 
 Once the submission issue is accepted, open a PR that:
 
-1. Adds `packs/<pack-id>/synthpanel-pack.yaml`.
+1. Adds `packs/<pack-id>/althing-pack.yaml`.
 2. Commits the regenerated `default.json` (produced by running
    `python scripts/build_registry.py`).
 
@@ -69,8 +69,8 @@ directory's first commit date; reviewers do not edit it manually.
 
 Calibration lets a pack advertise — or honestly report the absence of —
 ground-truth fit data against a public benchmark. Calibration runs are
-produced by `synthpanel pack calibrate` (see the
-[synthpanel calibration docs](https://synthpanel.dev/docs/calibration)) and
+produced by `althing pack calibrate` (see the
+[althing calibration docs](https://althing.dev/docs/calibration)) and
 declared on the pack YAML at the top level:
 
 ```yaml
@@ -84,8 +84,8 @@ calibration:
     extractor: pick_one:auto-derived
     panelist_cost_usd: 0.6451
     calibrated_at: 2026-04-26T14:23:00Z
-    synthpanel_version: 0.11.1
-    methodology_url: https://synthpanel.dev/docs/calibration
+    althing_version: 0.11.1
+    methodology_url: https://althing.dev/docs/calibration
 ```
 
 Required per-entry fields: `dataset`, `question`, `jsd`, `n`,

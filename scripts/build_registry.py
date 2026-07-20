@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Build default.json from packs/*/synthpanel-pack.yaml.
+"""Build default.json from packs/*/althing-pack.yaml.
 
-Walks every `packs/<id>/synthpanel-pack.yaml`, validates each pack against
-synthpanel's persona-pack schema (via `synth_panel.mcp.data.validate_persona_pack`),
+Walks every `packs/<id>/althing-pack.yaml`, validates each pack against
+althing's persona-pack schema (via `althing.mcp.data.validate_persona_pack`),
 and emits a registry index matching `schema/default.schema.json`.
 
 Output is deterministic: stable sort by id, canonical JSON (2-space indent,
@@ -34,7 +34,7 @@ import yaml
 REPO_ROOT = Path(__file__).resolve().parent.parent
 PACKS_DIR = REPO_ROOT / "packs"
 OUTPUT = REPO_ROOT / "default.json"
-REGISTRY_REPO = "DataViking-Tech/synthpanel-registry"
+REGISTRY_REPO = "DataViking-Tech/althing-registry"
 SCHEMA_VERSION = 1
 
 CALIBRATION_REQUIRED_FIELDS = ("dataset", "question", "jsd", "n", "calibrated_at")
@@ -189,11 +189,11 @@ def _validate_calibration(raw: Any, pack_id: str) -> list[dict[str, Any]]:
 def _validate_and_build_entry(pack_dir: Path) -> dict[str, Any]:
     """Validate one pack directory and return its default.json entry."""
     # Import here so a missing dep yields a clear error path, not an import-time crash.
-    from synth_panel.mcp.data import PackValidationError, validate_persona_pack
+    from althing.mcp.data import PackValidationError, validate_persona_pack
 
-    yaml_path = pack_dir / "synthpanel-pack.yaml"
+    yaml_path = pack_dir / "althing-pack.yaml"
     if not yaml_path.is_file():
-        raise PackError(f"{pack_dir.name}: missing synthpanel-pack.yaml")
+        raise PackError(f"{pack_dir.name}: missing althing-pack.yaml")
 
     data = _load_yaml(yaml_path)
     pack_id = str(data.get("id", "")).strip()
@@ -220,7 +220,7 @@ def _validate_and_build_entry(pack_dir: Path) -> dict[str, Any]:
         "name": str(data["name"]).strip() if data.get("name") else pack_id,
         "description": _normalize_description(data.get("description"), pack_id),
         "repo": REGISTRY_REPO,
-        "path": f"packs/{pack_id}/synthpanel-pack.yaml",
+        "path": f"packs/{pack_id}/althing-pack.yaml",
         "author": _normalize_author(data.get("author"), pack_id),
         "added_at": _first_commit_date(pack_dir),
         "calibration": None,
