@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-04-25T05:49:33Z",
+  "generated_at": "2026-07-20T04:52:20Z",
   "packs": [
     {
       "added_at": "2026-04-25",
@@ -11,8 +11,8 @@
       "id": "age-spectrum-boomer",
       "kind": "persona",
       "name": "Age Spectrum: Boomer",
-      "path": "packs/age-spectrum-boomer/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/age-spectrum-boomer/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -25,8 +25,8 @@
       "id": "age-spectrum-gen-z",
       "kind": "persona",
       "name": "Age Spectrum: Gen-Z",
-      "path": "packs/age-spectrum-gen-z/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/age-spectrum-gen-z/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -39,8 +39,8 @@
       "id": "climate-tech-buyer",
       "kind": "persona",
       "name": "Climate-Tech Buyer",
-      "path": "packs/climate-tech-buyer/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/climate-tech-buyer/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -53,8 +53,8 @@
       "id": "contrarian-stress",
       "kind": "persona",
       "name": "contrarian-stress",
-      "path": "packs/contrarian-stress/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/contrarian-stress/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -67,8 +67,8 @@
       "id": "creator-economy-builder",
       "kind": "persona",
       "name": "Creator Economy Builder",
-      "path": "packs/creator-economy-builder/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/creator-economy-builder/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -81,8 +81,8 @@
       "id": "fintech-pm",
       "kind": "persona",
       "name": "fintech-pm",
-      "path": "packs/fintech-pm/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/fintech-pm/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -95,8 +95,8 @@
       "id": "geo-emerging-markets",
       "kind": "persona",
       "name": "Geo: Emerging Markets",
-      "path": "packs/geo-emerging-markets/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/geo-emerging-markets/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -109,8 +109,8 @@
       "id": "geo-us-rural",
       "kind": "persona",
       "name": "Geo: US Rural",
-      "path": "packs/geo-us-rural/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/geo-us-rural/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -123,22 +123,22 @@
       "id": "healthcare-clinician",
       "kind": "persona",
       "name": "Healthcare Clinician",
-      "path": "packs/healthcare-clinician/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/healthcare-clinician/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
-      "added_at": "2026-04-23",
+      "added_at": "2026-07-19",
       "author": {
         "github": "DataViking-Tech"
       },
       "calibration": null,
-      "description": "Synthetic ICP for SynthPanel itself — UX researchers, PMs, market-research consultants, early-stage founders, AI/ML researchers, and devtool builders who represent the people who actually use SynthPanel.",
-      "id": "icp-synthpanel",
+      "description": "Synthetic ICP for Althing itself — UX researchers, PMs, market-research consultants, early-stage founders, AI/ML researchers, and devtool builders who represent the people who actually use Althing.",
+      "id": "icp-althing",
       "kind": "persona",
-      "name": "icp-synthpanel",
-      "path": "packs/icp-synthpanel/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "name": "icp-althing",
+      "path": "packs/icp-althing/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -151,8 +151,8 @@
       "id": "icp-traitprint-cloud",
       "kind": "persona",
       "name": "Traitprint Cloud ICP",
-      "path": "packs/icp-traitprint-cloud/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/icp-traitprint-cloud/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -165,8 +165,8 @@
       "id": "icp-traitprint-local",
       "kind": "persona",
       "name": "icp-traitprint-local",
-      "path": "packs/icp-traitprint-local/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/icp-traitprint-local/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -179,8 +179,8 @@
       "id": "legaltech-buyer",
       "kind": "persona",
       "name": "Legaltech Buyer",
-      "path": "packs/legaltech-buyer/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/legaltech-buyer/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     },
     {
@@ -193,8 +193,8 @@
       "id": "security-engineer",
       "kind": "persona",
       "name": "Security Engineer",
-      "path": "packs/security-engineer/synthpanel-pack.yaml",
-      "repo": "DataViking-Tech/synthpanel-registry",
+      "path": "packs/security-engineer/althing-pack.yaml",
+      "repo": "DataViking-Tech/althing-registry",
       "version": "1"
     }
   ],

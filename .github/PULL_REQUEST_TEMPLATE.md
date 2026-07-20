@@ -1,5 +1,5 @@
 <!--
-Thanks for contributing to the synthpanel registry. If this PR adds or
+Thanks for contributing to the althing registry. If this PR adds or
 modifies a pack entry, please fill in the checklist below. It mirrors the
 six review criteria in CONTRIBUTING.md so reviewers can verify quickly.
 
@@ -19,7 +19,7 @@ Closes #
 
 ## Review checklist (pack entries)
 
-- [ ] Pack YAML lives at `packs/<pack-id>/synthpanel-pack.yaml` (directory name matches pack `id:`)
+- [ ] Pack YAML lives at `packs/<pack-id>/althing-pack.yaml` (directory name matches pack `id:`)
 - [ ] `default.json` has been regenerated via `python scripts/build_registry.py`
 - [ ] Pack ID unique across `packs/` (build script rejects duplicates)
 - [ ] `author.github` is a public handle
